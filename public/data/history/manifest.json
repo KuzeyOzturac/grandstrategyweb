@@ -1,0 +1,131 @@
+{
+  "provider": "historical-basemaps",
+  "commit": "4b5039e50d8d2464b065bd76ad6086cd4597108d",
+  "license": "GPL-3.0",
+  "licenseUrl": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/LICENSE",
+  "snapshots": [
+    {
+      "year": 1900,
+      "label": "1900 source snapshot (day unspecified)",
+      "file": "history/1900.json",
+      "source": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1900.geojson",
+      "sourceSha256": "9c9221c851eaba4948e11b2a0b078e89239231f8c74df0dc321750ae234f10b5",
+      "features": 270,
+      "skippedDegenerate": [],
+      "license": "GPL-3.0"
+    },
+    {
+      "year": 1914,
+      "label": "1914 source snapshot (day unspecified)",
+      "file": "history/1914.json",
+      "source": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1914.geojson",
+      "sourceSha256": "5adf01da9a7c25c97d89236a90abe7c79ebe04f9dfe01f0cb975775172ad0caf",
+      "features": 177,
+      "skippedDegenerate": [],
+      "license": "GPL-3.0"
+    },
+    {
+      "year": 1920,
+      "label": "1920 source snapshot (day unspecified)",
+      "file": "history/1920.json",
+      "source": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1920.geojson",
+      "sourceSha256": "0ba12dcd8ef5c4477cb4fc76769faf6155c67da4b6fc1ad3176a0b0c98ec4ae9",
+      "features": 207,
+      "skippedDegenerate": [],
+      "license": "GPL-3.0"
+    },
+    {
+      "year": 1930,
+      "label": "1930 source snapshot (day unspecified)",
+      "file": "history/1930.json",
+      "source": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1930.geojson",
+      "sourceSha256": "4eb4c982ad6ebf0f98cc055d2f1403785c3b6fad79b20d992ba3b44b2e045563",
+      "features": 201,
+      "skippedDegenerate": [
+        "White Russia",
+        "White Russia",
+        "White Russia",
+        "White Russia",
+        "White Russia",
+        "White Russia",
+        "White Russia",
+        "White Russia"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "year": 1938,
+      "label": "1938 source snapshot (day unspecified)",
+      "file": "history/1938.json",
+      "source": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1938.geojson",
+      "sourceSha256": "f2565926fed1b197227b7fe126934a43ed75b8fce007e38be72a7d21a415d813",
+      "features": 251,
+      "skippedDegenerate": [
+        "Syria (France)",
+        "Kuwait",
+        "Jordan"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "year": 1945,
+      "label": "1945 source snapshot (day unspecified)",
+      "file": "history/1945.json",
+      "source": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1945.geojson",
+      "sourceSha256": "3005839db7bcc5256d511b3abb01f1140c0cce245189bc5c28e7d557a47bc775",
+      "features": 227,
+      "skippedDegenerate": [],
+      "license": "GPL-3.0"
+    },
+    {
+      "year": 1960,
+      "label": "1960 source snapshot (day unspecified)",
+      "file": "history/1960.json",
+      "source": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1960.geojson",
+      "sourceSha256": "6067386755f8fc120a4fca44f198952a18da89cd062aa8013d5a0d08cbad8988",
+      "features": 197,
+      "skippedDegenerate": [],
+      "license": "GPL-3.0"
+    },
+    {
+      "year": 1994,
+      "label": "1994 source snapshot (day unspecified)",
+      "file": "history/1994.json",
+      "source": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_1994.geojson",
+      "sourceSha256": "5369249d6b9d37d1cb799a87eb7f48783587f6c3b9e6d24de35ff58a4935c216",
+      "features": 238,
+      "skippedDegenerate": [
+        "Switzerland",
+        "Italy"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "year": 2000,
+      "label": "2000 source snapshot (day unspecified)",
+      "file": "history/2000.json",
+      "source": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_2000.geojson",
+      "sourceSha256": "7de99c532c410c5175abba2d540ed3a21f526f85abb9db408eafef88b0b7fcb3",
+      "features": 238,
+      "skippedDegenerate": [
+        "Switzerland",
+        "Italy"
+      ],
+      "license": "GPL-3.0"
+    },
+    {
+      "year": 2010,
+      "label": "2010 source snapshot (day unspecified)",
+      "file": "history/2010.json",
+      "source": "https://raw.githubusercontent.com/aourednik/historical-basemaps/4b5039e50d8d2464b065bd76ad6086cd4597108d/geojson/world_2010.geojson",
+      "sourceSha256": "d18dcbe41df5e68ec174e5f3887578142bf70fba72f56e204c9de5a8571ae0f4",
+      "features": 238,
+      "skippedDegenerate": [
+        "Switzerland",
+        "Italy"
+      ],
+      "license": "GPL-3.0"
+    }
+  ],
+  "retrieved": "2026-11-30"
+}
